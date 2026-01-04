@@ -1,0 +1,13 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+/* Project override: prefer inline-block for images that need vertical alignment
+	 This avoids lint warnings about `vertical-align` being ignored on `display:block`.
+	 If you prefer Tailwind's default (images as block), remove the rule below and
+	 use `class="inline-block align-middle"` on specific <img> elements instead.
+*/
+img.inline-block, img.align-middle, img.inline-block.align-middle {
+	display: inline-block;
+	vertical-align: middle;
+}

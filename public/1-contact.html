@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Lost in tra(i)nslation — Prototypingtools: onderzoek naar stationsschermen en taalgrenzen in België." />
+  <title>Lost in tra(i)nslation, prototypingtools</title>
+  <link href="./dist/output.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="assets/flexboxes.css">
+  <link rel="stylesheet" href="assets/nav.css">
+  <link rel="stylesheet" href="assets/typography.css">
+</head>
+<body>
+
+  <!-- Magazine-style hero / landing layout -->
+  <main class="max-w-6xl mx-auto px-6 py-16">
+    <section class="mag-layout">
+      <!-- Left: big visual (station photo) -->
+      <div class="mag-hero" aria-hidden="false">
+        <div class="mag-hero-inner" role="img" aria-label="Station photo">
+          <!-- Framed image: drop your file in assets/ and name it station2.jpg (or keep station.jpg fallback) -->
+          <img class="mag-hero-img inline-block align-middle" src="assets/images/trainstation.png" alt="Antwerpen Centraal - station" />
+        </div>
+      </div>
+
+      <!-- Right: title above the white panel, description inside the white panel -->
+      <aside class="mag-side">
+        <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">Lost in tra(i)nslation
+          <span class="subtitle block">prototypingtools</span>
+        </h1>
+
+
+
+        
+        <div class="text-panel">
+          <div class="descr-box mt-6">
+            <p class="mt-0 text-base md:text-lg leading-relaxed">
+In België doorkruisen treinen taalgrenzen.
+Een reiziger kan in Antwerpen (Nederlands taalgebied) opstappen en reizen naar Luik (Franstalig gebied) of Eupen (Duitstaliggebied).
+Tijdens deze reis vertrouwen passagiers op stationsschermen om correcte,
+duidelijke en toegankelijke informatie te krijgen. Niet alle reizigers delen echter
+dezelfde moedertaal, wat een uitdaging vormt voor communicatie en bruikbaarheid.
+            </p>
+          </div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <!-- fixed bottom CTA naar Weken -->
+  <div class="bottom-cta" aria-hidden="false">
+    <a class="weeks-btn" href="index.html" aria-label="Ga naar Weken">Weken</a>
+  </div>
+
+</body>
+</html>

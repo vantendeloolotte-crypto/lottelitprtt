@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>GSMschermen — Prototyping Tools</title>
+        <link href="./dist/output.css" rel="stylesheet">
+        <link rel="stylesheet" href="assets/styles.css">
+        <link rel="stylesheet" href="assets/flexboxes.css">
+        <link rel="stylesheet" href="assets/nav.css">
+        <link rel="stylesheet" href="assets/typography.css">
+        <style>
+                /* small page-specific tweaks to improve layout */
+                .page-header-row{ display:flex; justify-content:space-between; align-items:center; gap:1rem; margin-top:0.5rem; margin-bottom:1rem; }
+                .page-header-row .title{ margin:0; }
+                /* Shrink most visual elements slightly while keeping the title and info-box at normal size */
+                .shrink { font-size: 0.92rem; }
+                .shrink .sketch-frame img { height: 260px; }
+                .shrink .sketch-label { font-size: 0.9rem; }
+                .shrink .sketches-gallery { gap: 1rem; }
+                /* Ensure title and info-box keep their regular appearance */
+                .title { font-size: 2.5em; }
+                .info-box { font-size: 1.05rem; }
+        </style>
+</head>
+<body>
+    <main style="padding-top:90px;">
+        <div class="container shrink">
+            <header style="display:flex;justify-content:space-between;align-items:center;margin-top:0.5rem;">
+                <div>
+                    <h1 class="title">GSMschermen</h1>
+                    <p style="margin-top:0.25rem;color:rgba(255,255,255,0.8)">Week 4</p>
+                </div>
+            </header>
+
+            <div class="info-box">
+                <p>
+                    Ik ben begonnen met het uitwerken van de treinschermen voor op de gsm. Hierbij heb ik de eerste ontwerpen aangepast aan een mobiel formaat, met aandacht voor overzicht en gebruiksvriendelijkheid.
+                    Ik heb nagedacht over de indeling van de schermen, de leesbaarheid van de informatie en een logische navigatie voor de gebruiker.
+                    Deze eerste uitwerking vormt de basis voor de verdere ontwikkeling en verfijning van de treinschermen op gsm.
+                </p>
+            </div>
+
+            <section class="sketches-gallery shrink" aria-label="GSM schermen galerij">
+                <div class="sketch-frame">
+                    <a class="sketch-link" href="assets/images/Scherm­afbeelding%202025-12-02%20om%2015.03.45.png">
+                        <img class="inline-block align-middle" src="assets/images/Scherm­afbeelding%202025-12-02%20om%2015.03.45.png" onerror="this.onerror=null;this.src='https://via.placeholder.com/600x800?text=Schets+1'" alt="GSM scherm 1" />
+                    </a>
+                    <p class="sketch-label">GSM scherm 1</p>
+                </div>
+
+                <div class="sketch-frame">
+                    <a class="sketch-link" href="assets/images/Scherm­afbeelding%202025-12-02%20om%2015.03.55.png">
+                        <img class="inline-block align-middle" src="assets/images/Scherm­afbeelding%202025-12-02%20om%2015.03.55.png" onerror="this.onerror=null;this.src='https://via.placeholder.com/600x800?text=Schets+2'" alt="GSM scherm 2" />
+                    </a>
+                    <p class="sketch-label">GSM scherm 2</p>
+                </div>
+
+                <div class="sketch-frame">
+                    <a class="sketch-link" href="assets/images/Scherm­afbeelding%202025-12-02%20om%2015.04.02.png">
+                        <img class="inline-block align-middle" src="assets/images/Scherm­afbeelding%202025-12-02%20om%2015.04.02.png" onerror="this.onerror=null;this.src='https://via.placeholder.com/600x800?text=Schets+3'" alt="GSM scherm 3" />
+                    </a>
+                    <p class="sketch-label">GSM scherm 3</p>
+                </div>
+            </section>
+
+            <!-- fixed bottom CTA naar Weken -->
+            <div class="bottom-cta" aria-hidden="false">
+                <a class="weeks-btn" href="index.html" aria-label="Ga naar Weken">Weken</a>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

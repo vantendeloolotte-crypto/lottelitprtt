@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Schetsen — Prototyping Tools</title>
+    <link href="./dist/output.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/styles.css">
+    <link rel="stylesheet" href="assets/flexboxes.css">
+    <link rel="stylesheet" href="assets/nav.css">
+    <link rel="stylesheet" href="assets/typography.css">
+    <style>
+        /* small page-specific tweaks to improve layout */
+        .sketches-gallery{ display:grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap:1rem; align-items:start; }
+        .sketch-frame img{ width:100%; height:auto; display:block; border-radius:6px; }
+        .sketch-frame .sketch-label{ text-align:center; margin-top:0.5rem; color:rgba(0, 0, 0, 0.9); }
+        .page-header-row{ display:flex; justify-content:space-between; align-items:center; gap:1rem; margin-top:0.5rem; margin-bottom:1rem; }
+        .page-header-row .title{ margin:0; }
+        /* Shrink most visual elements slightly while keeping the title and info-box at normal size */
+        .shrink { font-size: 0.92rem; }
+        .shrink .sketch-frame img { height: 260px; object-fit:cover; }
+        .shrink .sketch-label { font-size: 0.9rem; }
+        .shrink .sketches-gallery { gap: 1rem; }
+        /* Ensure title and info-box keep their regular appearance */
+        .title { font-size: 2.5em; }
+        .info-box { font-size: 1.05rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="page-header-row">
+            <div>
+                <h1 class="title">Schetsen</h1>
+                <p style="margin-top:0.25rem; color:rgba(255, 255, 255, 0.8);">Week 1</p>
+            </div>
+        </div>
+        <div class="info-box">
+            <p>
+                In week 1 ben ik begonnen met het schetsen van de treinborden. Tijdens deze eerste fase heb ik verschillende
+                ideeën verkend en de basisvormen en indeling van de borden uitgewerkt. Dit schetsproces hielp mij om een duidelijk
+                beeld te krijgen van het ontwerp en vormde een belangrijke basis voor het verdere verloop van het project.
+            </p>
+        </div>
+
+        <section class="sketches-gallery shrink image-grid" aria-label="Galerij met schetsen">
+
+            <a class="clickable-card sketch-frame" href="assets/images/Unknown-17.jpg" aria-label="Open Schets 1">
+                <img class="inline-block align-middle" src="assets/images/Unknown-17.jpg" onerror="this.onerror=null;this.src='https://via.placeholder.com/600x800?text=Schets+1'" alt="Wireframe schets 1" />
+                <p class="sketch-label">Schets 1</p>
+            </a>
+
+            <a class="clickable-card sketch-frame" href="assets/images/Unknown-21.jpg" aria-label="Open Schets 2">
+                <img class="inline-block align-middle" src="assets/images/Unknown-21.jpg" onerror="this.onerror=null;this.src='https://via.placeholder.com/600x800?text=Schets+2'" alt="Wireframe schets 2" />
+                <p class="sketch-label">Schets 2</p>
+            </a>
+
+            <a class="clickable-card sketch-frame" href="assets/images/Unknown-22.jpg" aria-label="Open Schets 3">
+                <img class="inline-block align-middle" src="assets/images/Unknown-22.jpg" onerror="this.onerror=null;this.src='https://via.placeholder.com/600x800?text=Schets+3'" alt="Wireframe schets 3" />
+                <p class="sketch-label">Schets 3</p>
+            </a>
+
+            <a class="clickable-card sketch-frame" href="assets/images/Unknown-23.jpg" aria-label="Open Schets 4">
+                <img class="inline-block align-middle" src="assets/images/Unknown-23.jpg" onerror="this.onerror=null;this.src='https://via.placeholder.com/600x800?text=Schets+4'" alt="Wireframe schets 4" />
+                <p class="sketch-label">Schets 4</p>
+            </a>
+
+            <a class="clickable-card sketch-frame" href="assets/images/Unknown-24.jpg" aria-label="Open Schets 5">
+                <img class="inline-block align-middle" src="assets/images/Unknown-24.jpg" onerror="this.onerror=null;this.src='https://via.placeholder.com/600x800?text=Schets+5'" alt="Wireframe schets 5" />
+                <p class="sketch-label">Schets 5</p>
+            </a>
+
+            <a class="clickable-card sketch-frame" href="assets/images/Unknown-25.jpg" aria-label="Open Schets 6">
+                <img class="inline-block align-middle" src="assets/images/Unknown-25.jpg" onerror="this.onerror=null;this.src='https://via.placeholder.com/600x800?text=Schets+6'" alt="Wireframe schets 6" />
+                <p class="sketch-label">Schets 6</p>
+            </a>
+
+        </section>
+
+    <!-- fixed bottom CTA naar Weken -->
+        <div class="bottom-cta" aria-hidden="false">
+            <a class="weeks-btn" href="index.html" aria-label="Ga naar Weken">Weken</a>
+        </div>
+
+        </div>
+</body>
+</html>
